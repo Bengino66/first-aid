@@ -70,6 +70,11 @@ body {
     font-size: 1.1rem;
 }
 
+.header-search:focus-within {
+    border-color: #d32f2f;
+    box-shadow: 0 0 0 2px rgba(211, 47, 47, 0.2);
+}
+
 /* Nav Links Styling */
 .nav-links {
     display: flex;
@@ -324,4 +329,15 @@ h2 {
     margin-top: 40px;
     border-top: 1px solid #333;
     font-size: 12px;
+}
+
+/* Accessibility: Keyboard Focus Indicators */
+:focus-visible {
+    outline: 3px solid #d32f2f;
+    outline-offset: 2px;
+}
+
+/* Ensure search input doesn't show double outline since parent handles it */
+.header-search input:focus-visible {
+    outline: none;
 }
