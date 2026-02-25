@@ -1,0 +1,3 @@
+## 2026-02-25 - Accessibility & Micro-UX Baseline
+**Learning:** Implementing a consistent 'Skip to main content' link and global :focus-visible indicators significantly improves keyboard navigability without cluttering the visual UI for mouse users. Additionally, linking <label> elements and providing visible labels for forms is a critical micro-UX pattern often missed in initial development.
+**Action:** Always ensure the first element in the body is a skip-link and that all interactive elements have high-contrast focus states. Avoid relying solely on placeholders or aria-label when visible labels can be provided.
