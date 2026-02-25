@@ -29,7 +29,8 @@ if (isset($_POST['login'])) {
     <link rel="stylesheet" href="style.css">
     <style>
         .login-box { max-width: 400px; margin: 100px auto; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
-        .login-box input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; }
+        .login-box label { display: block; margin-top: 15px; font-size: 14px; font-weight: 600; color: #555; }
+        .login-box input { width: 100%; padding: 12px; margin: 5px 0 10px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
     </style>
 </head>
 <body style="background: #e9ecef;">
@@ -37,9 +38,13 @@ if (isset($_POST['login'])) {
         <h2 style="text-align: center; color: #d32f2f;">Admin Access</h2>
         <?php if(isset($error)) echo "<p style='color:red;'>$error</p>"; ?>
         <form method="POST">
-            <input type="text" name="username" placeholder="Username" required>
-            <input type="password" name="password" placeholder="Password" required>
-            <button type="submit" name="login" class="call-btn" style="width: 100%; border:none; cursor:pointer;">Sign In</button>
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter username" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+            <button type="submit" name="login" class="call-btn" style="width: 100%; border:none; cursor:pointer; margin-top: 20px;">Sign In</button>
         </form>
     </div>
 </body>
