@@ -1,3 +1,27 @@
+/* Skip Link */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 0;
+    background: #d32f2f;
+    color: white;
+    padding: 8px 16px;
+    z-index: 2000;
+    text-decoration: none;
+    font-weight: bold;
+    transition: top 0.3s ease;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Global Focus Styles */
+*:focus-visible {
+    outline: 3px solid #4CAF50;
+    outline-offset: 2px;
+}
+
 /* General Styling */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
