@@ -325,3 +325,21 @@ h2 {
     border-top: 1px solid #333;
     font-size: 12px;
 }
+/* Skip Link Styling */
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 0;
+    background: #d32f2f;
+    color: white;
+    padding: 10px 20px;
+    z-index: 10001;
+    text-decoration: none;
+    font-weight: bold;
+    transition: top 0.3s ease;
+}
+
+.skip-link:focus {
+    top: 0;
+    outline: 3px solid #4CAF50;
+}
