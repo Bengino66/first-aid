@@ -33,14 +33,19 @@ if (isset($_POST['login'])) {
     </style>
 </head>
 <body style="background: #e9ecef;">
-    <div class="login-box">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <main id="main-content" class="login-box">
         <h2 style="text-align: center; color: #d32f2f;">Admin Access</h2>
         <?php if(isset($error)) echo "<p style='color:red;'>$error</p>"; ?>
         <form method="POST">
-            <input type="text" name="username" placeholder="Username" required>
-            <input type="password" name="password" placeholder="Password" required>
+            <label for="username" class="visually-hidden">Username</label>
+            <input type="text" id="username" name="username" placeholder="Username" required>
+
+            <label for="password" class="visually-hidden">Password</label>
+            <input type="password" id="password" name="password" placeholder="Password" required>
+
             <button type="submit" name="login" class="call-btn" style="width: 100%; border:none; cursor:pointer;">Sign In</button>
         </form>
-    </div>
+    </main>
 </body>
 </html>
