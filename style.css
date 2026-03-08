@@ -325,3 +325,45 @@ h2 {
     border-top: 1px solid #333;
     font-size: 12px;
 }
+/* Accessibility: Skip Link */
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #d32f2f;
+    color: white;
+    padding: 10px 20px;
+    z-index: 10001;
+    border-radius: 0 0 8px 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: top 0.3s ease;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Global Focus Styles */
+:focus-visible {
+    outline: 3px solid #4CAF50;
+    outline-offset: 2px;
+}
+
+/* Specific focus styles for buttons and links */
+.call-btn:focus-visible, .donate-btn:focus-visible {
+    outline-color: #222;
+}
+
+/* Interaction: Card Focus Feedback */
+.contact-card:focus-within, .card:focus-within {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Interaction: Search Bar Focus Feedback */
+.header-search:focus-within {
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.3);
+    border-color: #4CAF50;
+}
