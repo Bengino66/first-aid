@@ -13,9 +13,9 @@
         </div>
     </header>
 
-    <main class="container" style="padding: 50px 0;">
+    <main id="main-content" class="container" style="padding: 50px 0;">
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
-            
+
             <div class="card" style="border-top: 8px solid #4CAF50;">
                 <div class="card-content">
                     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/M-PESA_LOGO-01.svg/512px-M-PESA_LOGO-01.svg.png" alt="M-Pesa" style="width: 120px; margin-bottom: 20px;">
