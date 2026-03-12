@@ -8,9 +8,9 @@
         $current_page = basename($_SERVER['PHP_SELF']);
         if ($current_page == 'index.php'): 
         ?>
-        <form action="index.php" method="GET" class="header-search">
-            <input type="text" name="query" placeholder="Search contacts or first aid...">
-            <button type="submit">🔍</button>
+        <form action="index.php" method="GET" class="header-search" role="search">
+            <input type="text" name="query" placeholder="Search contacts or first aid..." aria-label="Search contacts or first aid">
+            <button type="submit" aria-label="Submit search">🔍</button>
         </form>
         <?php endif; ?>
 
