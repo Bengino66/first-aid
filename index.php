@@ -10,7 +10,7 @@
 
    <?php include 'header.php'; ?>
 
-    <main class="container">
+    <main class="container" id="main-content">
         <section class="results-section">
             <h2>Verified Emergency Contacts</h2>
             <div class="grid">
@@ -23,7 +23,7 @@
       <section class="first-aid-section">
     <h2>First Aid Guidance</h2>
     <div class="grid">
-        
+
         <div class="card">
             <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400" class="card-img" alt="First Aid">
             <div class="card-content">
