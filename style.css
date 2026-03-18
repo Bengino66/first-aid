@@ -70,6 +70,24 @@ body {
     font-size: 1.1rem;
 }
 
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 0;
+    background: #d32f2f;
+    color: white;
+    padding: 12px 24px;
+    z-index: 10001;
+    transition: top 0.3s ease;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 0 0 8px 0;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
 /* Nav Links Styling */
 .nav-links {
     display: flex;
