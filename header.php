@@ -1,7 +1,8 @@
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="main-header">
     <div class="container header-grid">
         <a href="index.php" class="logo">
-            <span class="plus-icon">✚</span> EMERGENCY<span class="hub-text">HUB</span>
+            <span class="plus-icon" aria-hidden="true">✚</span> EMERGENCY<span class="hub-text">HUB</span>
         </a>
 
         <?php 

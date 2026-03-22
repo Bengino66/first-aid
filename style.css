@@ -325,3 +325,35 @@ h2 {
     border-top: 1px solid #333;
     font-size: 12px;
 }
+/* Accessibility Improvements */
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 20px;
+    background: #d32f2f;
+    color: white;
+    padding: 10px 20px;
+    z-index: 10001;
+    transition: top 0.3s ease;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 0 0 8px 8px;
+}
+.skip-link:focus {
+    top: 0;
+}
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+:focus-visible {
+    outline: 3px solid #4CAF50;
+    outline-offset: 2px;
+}
