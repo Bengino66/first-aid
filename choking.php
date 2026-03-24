@@ -9,13 +9,13 @@
 <body>
     <?php include 'header.php'; ?>
 
-    <main class="container" style="padding: 40px 0;">
+    <main id="main-content" class="container" style="padding: 40px 0;">
         <div class="card" style="max-width: 800px; margin: auto; padding: 30px;">
-            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800" class="card-img" style="height: 300px; margin-bottom: 20px;">
-            
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800" class="card-img" style="height: 300px; margin-bottom: 20px;" alt="Choking first aid">
+
             <h2 style="color: #d32f2f;">The "5-and-5" Approach</h2>
             <p>If the person is conscious but cannot cough, speak, or breathe, follow these steps:</p>
-            
+
             <ol style="margin: 20px 0; padding-left: 20px;">
                 <li style="margin-bottom: 15px;"><strong>5 Back Blows:</strong> Stand behind them and give 5 separate back blows between the shoulder blades with the heel of your hand.</li>
                 <li style="margin-bottom: 15px;"><strong>5 Abdominal Thrusts:</strong> Perform 5 Heimlich maneuvers (abdominal thrusts).</li>
@@ -27,5 +27,6 @@
             </div>
         </div>
     </main>
+    <?php include 'footer.php'; ?>
 </body>
 </html>

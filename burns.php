@@ -9,10 +9,10 @@
 <body>
    <?php include 'header.php'; ?>
 
-    <main class="container" style="padding: 40px 0;">
+    <main id="main-content" class="container" style="padding: 40px 0;">
         <div class="card" style="max-width: 800px; margin: auto; padding: 30px;">
-            <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=800" class="card-img" style="height: 300px; margin-bottom: 20px;">
-            
+            <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=800" class="card-img" style="height: 300px; margin-bottom: 20px;" alt="Burns first aid">
+
             <h2 style="color: #d32f2f;">Immediate Treatment</h2>
             <ol style="margin: 20px 0; padding-left: 20px;">
                 <li style="margin-bottom: 15px;"><strong>Cool the Burn:</strong> Run cool (not cold) tap water over the burn for at least 20 minutes.</li>
@@ -25,5 +25,6 @@
             </div>
         </div>
     </main>
+    <?php include 'footer.php'; ?>
 </body>
 </html>
