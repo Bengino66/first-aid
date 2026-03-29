@@ -9,10 +9,10 @@
 <body>
     <?php include 'header.php'; ?>
 
-    <main class="container" style="padding: 40px 0;">
+    <main id="main-content" class="container" style="padding: 40px 0;">
         <div class="card" style="max-width: 800px; margin: auto; padding: 30px;">
             <img src="https://images.unsplash.com/photo-1530213786676-41ad9f7736f6?w=800" class="card-img" style="height: 300px; margin-bottom: 20px;">
-            
+
             <h2 style="color: #d32f2f;">Stop, Support, Splint</h2>
             <ul style="list-style: none; padding: 0;">
                 <li style="margin-bottom: 20px;"><strong>1. Stop Bleeding:</strong> Apply pressure to the wound with a clean cloth if the bone has pierced the skin.</li>

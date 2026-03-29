@@ -7,6 +7,23 @@ body {
     color: #333;
 }
 
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 20px;
+    background: #d32f2f;
+    color: white;
+    padding: 10px 20px;
+    z-index: 10001;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 0 0 5px 5px;
+    transition: top 0.3s ease;
+}
+
+.skip-link:focus {
+    top: 0;
+}
 
 .container {
     width: 90%;
@@ -103,8 +120,8 @@ body {
     .header-search { order: 3; max-width: 100%; margin-top: 10px; }
 }
 
-/* THE GRID SYSTEM 
-   This ensures cards stay in their own space 
+/* THE GRID SYSTEM
+   This ensures cards stay in their own space
 */
 .grid {
     display: grid;
@@ -112,11 +129,11 @@ body {
     gap: 30px;
     margin-top: 20px;
     /* This ensures the container expands to fit all rows */
-    overflow: hidden; 
+    overflow: hidden;
 }
 
-/* THE CARD DESIGN 
-   Only ONE definition for .contact-card to avoid conflicts 
+/* THE CARD DESIGN
+   Only ONE definition for .contact-card to avoid conflicts
 */
 .contact-card, .card {
     background: #ffffff;
@@ -193,8 +210,8 @@ h3 {
     font-size: 14px;
 }
 
-/* SECTION BREAKS 
-   This prevents the "First Aid" section from jumping up 
+/* SECTION BREAKS
+   This prevents the "First Aid" section from jumping up
 */
 section {
     padding: 60px 0;
