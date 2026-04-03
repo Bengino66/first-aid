@@ -1,4 +1,5 @@
 <header class="main-header">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <div class="container header-grid">
         <a href="index.php" class="logo">
             <span class="plus-icon">✚</span> EMERGENCY<span class="hub-text">HUB</span>
