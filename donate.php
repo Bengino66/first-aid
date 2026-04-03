@@ -7,13 +7,14 @@
 </head>
 <body>
     <header style="background: #4CAF50; color: white; padding: 30px 0; text-align: center;">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
         <div class="container">
             <h1>Support Our Mission</h1>
             <p>Your donations help us keep emergency info free for everyone.</p>
         </div>
     </header>
 
-    <main class="container" style="padding: 50px 0;">
+    <main id="main-content" class="container" style="padding: 50px 0;">
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
             
             <div class="card" style="border-top: 8px solid #4CAF50;">
