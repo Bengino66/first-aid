@@ -1,0 +1,3 @@
+## 2025-05-14 - [Accessibility] Implementing Skip-to-Content in Legacy PHP
+**Learning:** In a multi-page PHP application with a mix of shared templates (header.php) and standalone pages (donate.php, admin_login.php), a 'Skip to main content' link must be added as the first child of `<body>` in every entry point. To ensure visibility over `position: sticky` headers, the skip link itself needs `position: fixed` and a higher `z-index` (e.g., 10001).
+**Action:** Always verify all entry points (not just shared headers) for accessibility patterns and use high z-index fixed positioning for overlays and skip links in apps with sticky navigation.
