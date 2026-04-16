@@ -1,3 +1,4 @@
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="main-header">
     <div class="container header-grid">
         <a href="index.php" class="logo">
