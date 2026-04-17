@@ -10,7 +10,7 @@
 <body>
     <?php include 'header.php'; ?>
 
-    <main class="container" style="padding: 40px 0;">
+    <main id="main-content" class="container" style="padding: 40px 0;" tabindex="-1">
         <div class="grid">
             <?php
             $sql = "SELECT * FROM training_resources";
