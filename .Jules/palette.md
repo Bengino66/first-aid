@@ -1,0 +1,3 @@
+## 2026-04-25 - Skip-to-content and SR-only patterns
+**Learning:** For a consistent keyboard navigation experience, every page needs a skip link as the first focusable element and a corresponding target with id='main-content' and tabindex='-1'. Icon-only buttons should have aria-labels and their associated inputs should have linked labels (hidden via .sr-only if necessary for design).
+**Action:** Always implement the .skip-link and .sr-only utility classes in the main stylesheet and apply them to shared headers and standalone entry pages. Ensure <main> tags are used for primary content areas to support semantic navigation.
