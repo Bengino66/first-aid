@@ -70,7 +70,7 @@ if (isset($_POST['add_resource'])) {
 <body>
     <?php include 'header.php'; ?>
 
-    <div class="container" style="padding: 40px 0;">
+    <main class="container" id="main-content" tabindex="-1" style="padding: 40px 0;">
         <h1>Admin Control Panel</h1>
         <?php if($message) echo "<div class='msg'>$message</div>"; ?>
 
@@ -145,7 +145,7 @@ if (isset($_POST['add_resource'])) {
             </div>
 
         </div>
-    </div>
+    </main>
 
     <?php include 'footer.php'; ?>
 </body>

@@ -1,0 +1,3 @@
+## 2025-05-14 - Implementing Global Accessibility in Legacy PHP
+**Learning:** Adding a "Skip to main content" link in a multi-page PHP app requires careful synchronization between the shared header and every individual page's main content container. Using `tabindex="-1"` on the target `#main-content` element is critical to ensure that focus is programmatically shifted for keyboard users, even if the element is not normally focusable.
+**Action:** When implementing skip-to-content patterns, audit all page entry points to ensure the target ID exists and use `tabindex="-1"` for consistent focus behavior.
