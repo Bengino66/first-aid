@@ -1,0 +1,3 @@
+## 2025-05-14 - Skip-to-Content Pattern in Multi-page PHP Apps
+**Learning:** Implementing a "Skip to main content" link in a legacy PHP application requires both a global header change and a standardized target container (`<main id="main-content" tabindex="-1">`) across all entry points to ensure focus is correctly managed for keyboard users.
+**Action:** Use surgical edits (like sed or targeted search-and-replace) to apply semantic container tags across multiple files while staying within strict line-count constraints (e.g., < 50 lines). Ensure the target has tabindex="-1" so browsers like Chrome/Safari shift focus correctly.
