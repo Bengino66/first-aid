@@ -32,8 +32,8 @@ if (isset($_POST['login'])) {
         .login-box input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; }
     </style>
 </head>
-<body style="background: #e9ecef;">
-    <div class="login-box">
+<body style="background: #e9ecef;"><a href="#main-content" class="skip-link">Skip to main content</a>
+    <main id="main-content" class="login-box" tabindex="-1">
         <h2 style="text-align: center; color: #d32f2f;">Admin Access</h2>
         <?php if(isset($error)) echo "<p style='color:red;'>$error</p>"; ?>
         <form method="POST">
@@ -41,6 +41,6 @@ if (isset($_POST['login'])) {
             <input type="password" name="password" placeholder="Password" required>
             <button type="submit" name="login" class="call-btn" style="width: 100%; border:none; cursor:pointer;">Sign In</button>
         </form>
-    </div>
+    </main>
 </body>
 </html>
