@@ -1,0 +1,3 @@
+## 2025-03-24 - [Skip Link Focus Management]
+**Learning:** In legacy PHP/HTML projects without a centralized router, implementing a global 'Skip to main content' link requires adding `tabindex="-1"` to the target container (`#main-content`). This ensures that browsers (specifically Chrome and Safari) correctly shift keyboard focus to the content area, not just the scroll position. Additionally, skip links must have a `z-index` higher than sticky headers (e.g., > 1000) to be visible when focused.
+**Action:** Always include `tabindex="-1"` on the target of a skip link and verify focus shift using `document.activeElement`.
