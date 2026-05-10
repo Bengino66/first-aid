@@ -60,7 +60,7 @@ body {
     color: rgb(18, 17, 17);
     padding: 8px;
     width: 100%;
-    outline: none;
+    outline: 0;
 }
 
 .header-search button {
@@ -324,4 +324,9 @@ h2 {
     margin-top: 40px;
     border-top: 1px solid #333;
     font-size: 12px;
-}
+}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.skip-link{position:fixed;top:-100px;left:50%;transform:translateX(-50%);background:#d32f2f;color:white;padding:10px 20px;z-index:10001;transition:top .3s;border-radius:0 0 8px 8px;font-weight:700;text-decoration:none}
+.skip-link:focus{top:0;outline:3px solid #4CAF50}
+.header-search:focus-within{box-shadow:0 0 0 3px rgba(76,175,80,.5);border-color:#4CAF50}
+.contact-card:focus-within,.card:focus-within{transform:translateY(-8px);box-shadow:0 8px 25px rgba(0,0,0,.15);outline:2px solid #d32f2f;outline-offset:4px}
+*:focus-visible{outline:3px solid #4CAF50;outline-offset:2px}
