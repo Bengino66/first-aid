@@ -1,3 +1,4 @@
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="main-header">
     <div class="container header-grid">
         <a href="index.php" class="logo">
@@ -8,9 +9,9 @@
         $current_page = basename($_SERVER['PHP_SELF']);
         if ($current_page == 'index.php'): 
         ?>
-        <form action="index.php" method="GET" class="header-search">
-            <input type="text" name="query" placeholder="Search contacts or first aid...">
-            <button type="submit">🔍</button>
+        <form action="index.php" method="GET" class="header-search" role="search">
+            <label for="search-input" class="sr-only">Search</label><input type="text" id="search-input" name="query" placeholder="Search...">
+            <button type="submit" aria-label="Search">🔍</button>
         </form>
         <?php endif; ?>
 
