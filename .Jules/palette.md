@@ -1,0 +1,3 @@
+## 2026-05-16 - Global Accessibility & Keyboard Focus Polish
+**Learning:** Implementing a "Skip to main content" link requires applying `tabindex="-1"` to the target container to ensure browsers like Chrome and Safari correctly shift keyboard focus to non-interactive elements. Additionally, using `:focus-within` on complex components like search bars and cards provides an intuitive way to signal keyboard engagement (e.g., lift effects or high-contrast outlines) that mirrors mouse-hover states.
+**Action:** Always verify that skip-link targets have `tabindex="-1"` and leverage `:focus-within` to mirror hover-state visuals for keyboard accessibility.
