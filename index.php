@@ -10,7 +10,7 @@
 
    <?php include 'header.php'; ?>
 
-    <main class="container">
+    <main id="main-content" tabindex="-1" class="container">
         <section class="results-section">
             <h2>Verified Emergency Contacts</h2>
             <div class="grid">
