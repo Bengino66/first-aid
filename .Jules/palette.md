@@ -1,0 +1,3 @@
+## 2026-05-19 - Standardizing Global Skip-to-Content Pattern
+**Learning:** Implementing a "Skip to main content" link requires both a global link in the header and a corresponding target (`id="main-content"`) in every unique page layout. Adding `tabindex="-1"` to the target is crucial for ensuring focus shifts correctly in all modern browsers, even if the element is not natively interactive.
+**Action:** When adding global accessibility features, perform a comprehensive audit of all standalone pages and shared templates to ensure the target ID is present and consistent. Always pair skip links with `tabindex="-1"` on the destination landmark.
