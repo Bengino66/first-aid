@@ -1,4 +1,9 @@
 /* General Styling */
+*:focus-visible {
+    outline: 3px solid #4CAF50;
+    outline-offset: 2px;
+}
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: #f4f7f6;
@@ -52,6 +57,12 @@ body {
     border-radius: 25px;
     padding: 5px 15px;
     border: 1px solid #fff;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.header-search:focus-within {
+    border-color: #4CAF50;
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.2);
 }
 
 .header-search input {
@@ -129,9 +140,11 @@ body {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.contact-card:hover, .card:hover {
+.contact-card:hover, .card:hover,
+.contact-card:focus-within, .card:focus-within {
     transform: translateY(-8px);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    outline: none;
 }
 
 .card-img {
@@ -324,4 +337,17 @@ h2 {
     margin-top: 40px;
     border-top: 1px solid #333;
     font-size: 12px;
+}
+
+/* Accessibility Utilities */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
 }
