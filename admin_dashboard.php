@@ -34,11 +34,11 @@ if (isset($_POST['add_resource'])) {
     $topic = $_POST['topic'];
     $desc = $_POST['description'];
     $video = $_POST['video_url'];
-    
+
     $target_dir = "uploads/";
     $file_name = basename($_FILES["file_to_upload"]["name"]);
     $target_file = $target_dir . $file_name;
-    
+
     if (move_uploaded_file($_FILES["file_to_upload"]["tmp_name"], $target_file)) {
         $stmt = $conn->prepare("INSERT INTO training_resources (topic, resource_type, description, file_link, video_url) VALUES (?, 'Document', ?, ?, ?)");
         $stmt->bind_param("ssss", $topic, $desc, $file_name, $video);
@@ -70,18 +70,18 @@ if (isset($_POST['add_resource'])) {
 <body>
     <?php include 'header.php'; ?>
 
-    <div class="container" style="padding: 40px 0;">
+    <main id="main-content" tabindex="-1" class="container" style="padding: 40px 0;">
         <h1>Admin Control Panel</h1>
         <?php if($message) echo "<div class='msg'>$message</div>"; ?>
 
         <div class="admin-grid">
-            
+
             <div class="admin-card">
                 <h3>Add Emergency Contact</h3>
                 <form method="POST" class="admin-form">
                     <label>Agency Name</label>
                     <input type="text" name="name" placeholder="e.g. Red Cross" required>
-                    
+
                     <label>Category</label>
                     <select name="category">
                         <option value="Police">Police</option>
@@ -89,10 +89,10 @@ if (isset($_POST['add_resource'])) {
                         <option value="Fire">Fire Department</option>
                         <option value="Crisis">Crisis / Suicide Line</option>
                     </select>
-                    
+
                     <label>Phone Number</label>
                     <input type="text" name="phone" placeholder="e.g. 999 or 0712..." required>
-                    
+
                     <button type="submit" name="add_contact" class="call-btn" style="width:100%; border:none;">Add Contact</button>
                 </form>
 
@@ -116,16 +116,16 @@ if (isset($_POST['add_resource'])) {
                 <form method="POST" enctype="multipart/form-data" class="admin-form">
                     <label>Resource Title</label>
                     <input type="text" name="topic" placeholder="e.g. First Aid Manual" required>
-                    
+
                     <label>Short Description</label>
                     <textarea name="description" rows="2"></textarea>
-                    
+
                     <label>Choose File (PDF/Image)</label>
                     <input type="file" name="file_to_upload" required>
-                    
+
                     <label>Video URL (Optional YouTube Embed)</label>
                     <input type="text" name="video_url" placeholder="https://www.youtube.com/embed/...">
-                    
+
                     <button type="submit" name="add_resource" class="call-btn" style="width:100%; border:none; background:#222;">Upload Resource</button>
                 </form>
 
@@ -145,7 +145,7 @@ if (isset($_POST['add_resource'])) {
             </div>
 
         </div>
-    </div>
+    </main>
 
     <?php include 'footer.php'; ?>
 </body>
