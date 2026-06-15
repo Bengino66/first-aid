@@ -10,7 +10,7 @@
 
    <?php include 'header.php'; ?>
 
-    <main class="container">
+    <main id="main-content" tabindex="-1" class="container">
         <section class="results-section">
             <h2>Verified Emergency Contacts</h2>
             <div class="grid">
@@ -25,7 +25,7 @@
     <div class="grid">
         
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400" class="card-img" alt="First Aid">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400" class="card-img" alt="Illustration of Choking first aid procedure">
             <div class="card-content">
                 <h3>Choking</h3>
                 <p>Learn the 5-and-5 approach: 5 back blows and 5 abdominal thrusts.</p>
@@ -34,7 +34,7 @@
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=400" class="card-img" alt="First Aid">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=400" class="card-img" alt="Illustration of Heavy Bleeding first aid treatment">
             <div class="card-content">
                 <h3>Heavy Bleeding</h3>
                 <p>Apply firm, steady pressure to the wound using a clean cloth.</p>
@@ -43,7 +43,7 @@
         </div>
 
         <div class="card">
-    <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=400" class="card-img" alt="Burns">
+    <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=400" class="card-img" alt="Illustration of Burns and Scalds first aid treatment">
     <div class="card-content">
         <h3>Burns & Scalds</h3>
         <p>Cool the burn with running water for 20 minutes...</p>
@@ -52,7 +52,7 @@
 </div>
 
 <div class="card">
-    <img src="https://images.unsplash.com/photo-1530213786676-41ad9f7736f6?w=400" class="card-img" alt="Fractures">
+    <img src="https://images.unsplash.com/photo-1530213786676-41ad9f7736f6?w=400" class="card-img" alt="Illustration of Fractures first aid treatment">
     <div class="card-content">
         <h3>Broken Bones</h3>
         <p>Immobilize the limb and apply ice to reduce swelling...</p>
