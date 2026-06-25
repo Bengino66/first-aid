@@ -32,7 +32,7 @@ if ($result->num_rows > 0) {
 
         echo "<div class='contact-card'>";
             // Display your local image
-            echo "<img src='$imagePath' alt='Emergency Service' class='card-img'>";
+            echo "<img src='$imagePath' alt='Illustration of " . htmlspecialchars($row['category']) . " emergency service' class='card-img'>";
             echo "<div class='card-content'>";
                 echo "<h3>" . htmlspecialchars($row['name']) . "</h3>";
                 echo "<span class='badge'>" . htmlspecialchars($row['category']) . "</span>";
