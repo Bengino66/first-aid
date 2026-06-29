@@ -1,3 +1,4 @@
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="main-header">
     <div class="container header-grid">
         <a href="index.php" class="logo">
@@ -10,7 +11,7 @@
         ?>
         <form action="index.php" method="GET" class="header-search">
             <input type="text" name="query" placeholder="Search contacts or first aid...">
-            <button type="submit">🔍</button>
+            <button type="submit"><span class="sr-only">Search</span>🔍</button>
         </form>
         <?php endif; ?>
 
