@@ -10,7 +10,7 @@
         ?>
         <form action="index.php" method="GET" class="header-search">
             <input type="text" name="query" placeholder="Search contacts or first aid...">
-            <button type="submit">🔍</button>
+            <button type="submit" aria-label="Search">🔍</button>
         </form>
         <?php endif; ?>
 
