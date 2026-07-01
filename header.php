@@ -9,8 +9,11 @@
         if ($current_page == 'index.php'): 
         ?>
         <form action="index.php" method="GET" class="header-search">
-            <input type="text" name="query" placeholder="Search contacts or first aid...">
-            <button type="submit">🔍</button>
+            <input type="text" name="query" placeholder="Search contacts or first aid..." aria-label="Search contacts or first aid">
+            <button type="submit">
+                <span class="sr-only">Search</span>
+                <span aria-hidden="true">🔍</span>
+            </button>
         </form>
         <?php endif; ?>
 
