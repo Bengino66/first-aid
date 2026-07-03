@@ -1,0 +1,3 @@
+## 2026-07-03 - Enhancing keyboard accessibility with skip links
+**Learning:** In procedural PHP applications with shared headers, a "Skip to main content" link is a high-impact, low-effort accessibility win. It allows keyboard and screen reader users to bypass repetitive navigation. However, it requires consistent implementation of a target ID (e.g., #main-content) and tabindex="-1" across all pages to ensure reliable focus management.
+**Action:** When working on legacy or procedural web apps, always check for a skip link and ensure all pages have a clearly defined <main> or content area with a corresponding ID.
