@@ -33,7 +33,7 @@ if (isset($_POST['login'])) {
     </style>
 </head>
 <body style="background: #e9ecef;">
-    <div class="login-box">
+    <main id="main-content" class="login-box" tabindex="-1">
         <h2 style="text-align: center; color: #d32f2f;">Admin Access</h2>
         <?php if(isset($error)) echo "<p style='color:red;'>$error</p>"; ?>
         <form method="POST">

@@ -1,3 +1,4 @@
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,7 +14,7 @@
         </div>
     </header>
 
-    <main class="container" style="padding: 50px 0;">
+    <main id="main-content" class="container" style="padding: 50px 0;" tabindex="-1">
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
             
             <div class="card" style="border-top: 8px solid #4CAF50;">
