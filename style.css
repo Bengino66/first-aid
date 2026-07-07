@@ -1,4 +1,9 @@
 /* General Styling */
+*:focus-visible { outline: 3px solid #4CAF50; outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }
+.skip-link { position: absolute; top: -40px; left: 50%; transform: translateX(-50%); background: #d32f2f; color: white; padding: 8px 16px; z-index: 1001; text-decoration: none; font-weight: bold; border-radius: 0 0 8px 8px; transition: top 0.3s ease; }
+.skip-link:focus { top: 0; }
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: #f4f7f6;
@@ -51,8 +56,11 @@ body {
     background: #fff;
     border-radius: 25px;
     padding: 5px 15px;
-    border: 1px solid #fff;
+    border: 1px solid #ccc;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
 }
+
+.header-search:focus-within { border-color: #4CAF50; box-shadow: 0 0 8px rgba(76, 175, 80, 0.4); }
 
 .header-search input {
     background: transparent;
